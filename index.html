@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi K-Track</title>
+<style>
+  body{font-family:Arial,Helvetica,sans-serif;max-width:760px;margin:32px auto;padding:0 18px;color:#1D1540;line-height:1.65;background:#F8F6FC}
+  h1{color:#E0306B} h2{margin-top:28px} table{border-collapse:collapse;width:100%} td,th{border:1px solid #DDD7EE;padding:8px;text-align:left;vertical-align:top}
+  th{background:#E0306B;color:#fff} .muted{color:#5C5680;font-size:.92em}
+</style>
+</head>
+<body>
+<h1>Kebijakan Privasi K-Track</h1>
+<p class="muted">Berlaku mulai: 4 Desember 2026 &middot; Versi aplikasi: 1.0.0</p>
+
+<p>K-Track adalah aplikasi pencatat K-drama (watchlist, progres episode, dan pengingat menonton). Aplikasi ini dikembangkan oleh <b>Andini Octania</b> sebagai proyek mata kuliah Pengembangan Aplikasi Perangkat Bergerak. Kontak: <b>andinioctania@gmail.com</b>.</p>
+
+<h2>1. Data yang disimpan di perangkat Anda</h2>
+<table>
+<tr><th>Data</th><th>Keterangan</th></tr>
+<tr><td>Akun</td><td>Nama, email, dan password. Password <b>tidak</b> disimpan sebagai teks asli, melainkan sebagai hash SHA-256 dengan salt acak.</td></tr>
+<tr><td>Data tontonan</td><td>Daftar drama, status (Want to Watch, Watching, Completed), dan episode terakhir yang Anda tonton, termasuk drama yang Anda tambahkan sendiri.</td></tr>
+<tr><td>Pengaturan</td><td>Sesi login, pengaturan Spoiler Protection, serta status dan jam pengingat menonton.</td></tr>
+</table>
+<p>Seluruh data di atas tersimpan <b>hanya di penyimpanan lokal perangkat Anda</b> (basis data SQLite dan SharedPreferences). Kami tidak mengirimkannya ke server kami dan tidak memiliki server yang menyimpan data pengguna.</p>
+
+<h2>2. Data yang dikirim ke layanan pihak ketiga</h2>
+<p>Fitur <i>Cari online</i> dan <i>Info Online</i> memakai API publik <b>TVMaze</b> (tvmaze.com). Saat Anda memakai fitur tersebut:</p>
+<ul>
+<li>Judul yang Anda ketik atau nomor serial dikirim ke api.tvmaze.com untuk mengambil data drama.</li>
+<li>Poster diunduh dari static.tvmaze.com.</li>
+<li>Seperti permintaan internet pada umumnya, alamat IP perangkat Anda terlihat oleh server TVMaze. Data pribadi lain (nama, email, daftar tontonan) <b>tidak</b> dikirim.</li>
+</ul>
+<p>Data drama dari TVMaze dilisensikan CC BY-SA dan ditampilkan dengan atribusi "Sumber data: TVmaze.com". Kebijakan privasi TVMaze berlaku untuk layanan mereka.</p>
+
+<h2>3. Izin yang diminta</h2>
+<table>
+<tr><th>Izin</th><th>Tujuan</th></tr>
+<tr><td>Internet</td><td>Mengambil data dan poster dari TVMaze.</td></tr>
+<tr><td>Notifikasi</td><td>Menampilkan pengingat menonton. Hanya muncul bila Anda mengaktifkannya.</td></tr>
+<tr><td>Menerima selesai boot (RECEIVE_BOOT_COMPLETED)</td><td>Memasang kembali jadwal pengingat setelah perangkat dinyalakan ulang.</td></tr>
+</table>
+<p>K-Track tidak meminta akses lokasi, kontak, kamera, mikrofon, atau berkas pribadi Anda.</p>
+
+<h2>4. Yang tidak kami lakukan</h2>
+<ul>
+<li>Tidak menampilkan iklan dan tidak memakai SDK iklan.</li>
+<li>Tidak memakai analitik, pelacak, atau pelaporan crash pihak ketiga.</li>
+<li>Tidak menjual atau membagikan data Anda kepada pihak lain.</li>
+</ul>
+
+<h2>5. Penghapusan data</h2>
+<p>Anda dapat menghapus seluruh data K-Track dengan menghapus (uninstall) aplikasi atau memilih <i>Hapus data</i> pada pengaturan aplikasi di perangkat. Drama yang Anda tambahkan sendiri dapat dihapus dari halaman detail drama.</p>
+
+<h2>6. Anak-anak</h2>
+<p>K-Track tidak ditujukan khusus untuk anak di bawah 13 tahun dan tidak mengumpulkan data pribadi secara sengaja dari anak-anak.</p>
+
+<h2>7. Perubahan kebijakan</h2>
+<p>Jika kebijakan ini berubah, versi terbaru akan dipublikasikan di halaman ini dengan tanggal pembaruan.</p>
+
+<h2>8. Kontak</h2>
+<p>Pertanyaan tentang privasi dapat dikirim ke <b>andinioctania@gmail.com</b>.</p>
+
+<hr>
+<h1>Privacy Policy (English summary)</h1>
+<p>K-Track stores your account (hashed password), watch list, progress, and settings <b>only on your device</b>. When you use the online search or online info features, the title you type (or a show ID) is sent to the public TVMaze API and posters are downloaded from TVMaze; your IP address is visible to that service, but no other personal data is sent. The app requests Internet, Notifications (for optional reminders), and Receive Boot Completed (to restore reminders after restart). There are no ads, analytics, or trackers, and no data is sold or shared. Uninstalling the app deletes all local data. Contact: andinioctania@gmail.com.</p>
+</body>
+</html>
